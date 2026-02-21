@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* GOV.UK-inspired design tokens */
+@theme {
+  --color-govuk-text: #0b0c0c;
+  --color-govuk-text-secondary: #505a5f;
+  --color-govuk-brand: #1d70b8;
+  --color-govuk-brand-hover: #003078;
+  --color-govuk-border: #b1b4b6;
+  --color-govuk-background: #f3f2f1;
+  --color-govuk-surface: #ffffff;
+  --color-govuk-focus: #ffdd00;
+  --font-govuk: "GDS Transport", "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  font-family: var(--font-govuk);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--color-govuk-background);
+  color: var(--color-govuk-text);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Focus outline for accessibility (GOV.UK style) */
+*:focus-visible {
+  outline: 3px solid var(--color-govuk-focus);
+  outline-offset: 2px;
+}
