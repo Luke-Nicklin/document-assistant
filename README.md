@@ -34,3 +34,4 @@ npm run build
 
 Output is in `dist/`.
 # document-assistant
+# document-assistant
